@@ -1,0 +1,22 @@
+{
+  "name": "lista-de-tareas-multiparadigma",
+  "version": "1.0.0",
+  "description": "Trabajo final: lista de tareas que combina programación estructurada, orientada a objetos, funcional y lógica (TypeScript + LogicJS)",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "start:build": "node dist/src/index.js",
+    "test": "tsx --test --test-reporter=spec \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "logicjs": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

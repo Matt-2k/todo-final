@@ -1,0 +1,194 @@
+[
+  {
+    "id": "1818e811-892f-402b-923f-0824128b2f33",
+    "titulo": "Estudiar HTML y CSS",
+    "descripcion": "Repasar box model, flexbox y selectores",
+    "estado": "PENDING",
+    "creacion": "2026-11-12T12:00:00Z",
+    "ultimaEdicion": "2026-11-12T12:00:00Z",
+    "vencimiento": null,
+    "dificultad": 1,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "3d9c1724-11e2-4b8f-ab0d-549b6f03675a",
+    "titulo": "Practicar SQL",
+    "descripcion": "Joins, GROUP BY y subconsultas",
+    "estado": "PENDING",
+    "creacion": "2026-10-26T12:00:00Z",
+    "ultimaEdicion": "2026-10-26T12:00:00Z",
+    "vencimiento": "2026-12-13T12:00:00Z",
+    "dificultad": 1,
+    "relacionadas": [
+      "f29d0da9-953f-48f1-a09f-76b5a170b338"
+    ],
+    "eliminadaEn": null
+  },
+  {
+    "id": "f29d0da9-953f-48f1-a09f-76b5a170b338",
+    "titulo": "Leer sobre TypeScript",
+    "descripcion": "Tipos, interfaces y generics",
+    "estado": "IN-PROGRESS",
+    "creacion": "2026-10-28T12:00:00Z",
+    "ultimaEdicion": "2026-10-29T12:00:00Z",
+    "vencimiento": "2026-12-23T12:00:00Z",
+    "dificultad": 1,
+    "relacionadas": [
+      "1a61dbe2-2e44-458b-ae97-ba94d0eda82f"
+    ],
+    "eliminadaEn": null
+  },
+  {
+    "id": "2217bead-dbc4-46cb-8e81-973e0becd7b0",
+    "titulo": "Armar el portfolio",
+    "descripcion": null,
+    "estado": "PENDING",
+    "creacion": "2026-10-27T12:00:00Z",
+    "ultimaEdicion": null,
+    "vencimiento": "2026-11-28T12:00:00Z",
+    "dificultad": 1,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "1a61dbe2-2e44-458b-ae97-ba94d0eda82f",
+    "titulo": "Resolver TP de Java",
+    "descripcion": "Clases y herencia",
+    "estado": "FINISHED",
+    "creacion": "2026-11-06T12:00:00Z",
+    "ultimaEdicion": "2026-11-10T12:00:00Z",
+    "vencimiento": "2026-11-30T12:00:00Z",
+    "dificultad": 3,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "34b9b5df-9e77-49b1-8f42-05b4907a70c3",
+    "titulo": "Preparar exposición de Paradigmas",
+    "descripcion": "Demo de 15 minutos",
+    "estado": "IN-PROGRESS",
+    "creacion": "2026-10-27T12:00:00Z",
+    "ultimaEdicion": "2026-10-27T12:00:00Z",
+    "vencimiento": "2026-12-09T15:00:00Z",
+    "dificultad": 3,
+    "relacionadas": [
+      "f1d69ed6-17f5-4837-9708-20fe119a72d1",
+      "65dc9f50-3f63-4f83-bd05-61e6211c70cf"
+    ],
+    "eliminadaEn": null
+  },
+  {
+    "id": "4cbd87ad-5c90-4958-b403-e430ec66a787",
+    "titulo": "Repasar JavaScript asíncrono",
+    "descripcion": "Promesas y async/await",
+    "estado": "PENDING",
+    "creacion": "2026-10-20T12:00:00Z",
+    "ultimaEdicion": "2026-10-24T12:00:00Z",
+    "vencimiento": "2026-12-21T12:00:00Z",
+    "dificultad": 1,
+    "relacionadas": [
+      "ca02135e-92b1-43f2-8ede-0d7ac3baea9e"
+    ],
+    "eliminadaEn": null
+  },
+  {
+    "id": "e00902c7-7ebf-4206-8673-47214cdd2055",
+    "titulo": "Hacer el final de Matemática I",
+    "descripcion": null,
+    "estado": "PENDING",
+    "creacion": "2026-10-13T12:00:00Z",
+    "ultimaEdicion": "2026-10-17T12:00:00Z",
+    "vencimiento": "2026-12-02T12:00:00Z",
+    "dificultad": 3,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "2a3af4d4-6b0a-48e8-830e-07bc1e398f10",
+    "titulo": "Instalar Node y configurar el editor",
+    "descripcion": null,
+    "estado": "IN-PROGRESS",
+    "creacion": "2026-10-17T12:00:00Z",
+    "ultimaEdicion": null,
+    "vencimiento": "2026-12-16T12:00:00Z",
+    "dificultad": 2,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "ca02135e-92b1-43f2-8ede-0d7ac3baea9e",
+    "titulo": "Estudiar LogicJS",
+    "descripcion": "Hechos, reglas y consultas",
+    "estado": "FINISHED",
+    "creacion": "2026-11-23T12:00:00Z",
+    "ultimaEdicion": "2026-11-23T12:00:00Z",
+    "vencimiento": "2026-12-28T12:00:00Z",
+    "dificultad": 3,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "f1d69ed6-17f5-4837-9708-20fe119a72d1",
+    "titulo": "Refactorizar la lista de tareas",
+    "descripcion": "Aplicar buenas prácticas por paradigma",
+    "estado": "FINISHED",
+    "creacion": "2026-11-11T12:00:00Z",
+    "ultimaEdicion": "2026-11-14T12:00:00Z",
+    "vencimiento": "2026-12-16T12:00:00Z",
+    "dificultad": 2,
+    "relacionadas": [
+      "65dc9f50-3f63-4f83-bd05-61e6211c70cf",
+      "d1bc52d9-230d-477e-a225-71594720771f"
+    ],
+    "eliminadaEn": null
+  },
+  {
+    "id": "ae658f33-fe3b-490b-93f4-48b3a5aa3c81",
+    "titulo": "Subir el proyecto a GitHub",
+    "descripcion": null,
+    "estado": "CANCELED",
+    "creacion": "2026-11-02T12:00:00Z",
+    "ultimaEdicion": "2026-11-04T12:00:00Z",
+    "vencimiento": "2026-11-29T12:00:00Z",
+    "dificultad": 2,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "7631a992-f0ce-4835-85c6-af0758d5563d",
+    "titulo": "Armar el CV para el mercado IT",
+    "descripcion": "Destacar proyectos",
+    "estado": "PENDING",
+    "creacion": "2026-11-14T12:00:00Z",
+    "ultimaEdicion": null,
+    "vencimiento": null,
+    "dificultad": 2,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "65dc9f50-3f63-4f83-bd05-61e6211c70cf",
+    "titulo": "Practicar programación funcional",
+    "descripcion": "map, filter, reduce, composición",
+    "estado": "PENDING",
+    "creacion": "2026-11-22T12:00:00Z",
+    "ultimaEdicion": "2026-11-24T12:00:00Z",
+    "vencimiento": "2026-12-08T12:00:00Z",
+    "dificultad": 2,
+    "relacionadas": [],
+    "eliminadaEn": null
+  },
+  {
+    "id": "d1bc52d9-230d-477e-a225-71594720771f",
+    "titulo": "Escribir los tests de la aplicación",
+    "descripcion": null,
+    "estado": "IN-PROGRESS",
+    "creacion": "2026-10-08T12:00:00Z",
+    "ultimaEdicion": "2026-10-12T12:00:00Z",
+    "vencimiento": "2026-12-02T12:00:00Z",
+    "dificultad": 2,
+    "relacionadas": [],
+    "eliminadaEn": null
+  }
+]
